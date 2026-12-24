@@ -16,9 +16,8 @@
 ```javascript
 let nitin = {
     role: "Full Stack Developer",
-    focus: ["DevOps", "Web3", "Cloud"],
+    focus: ["DevOps", "Cloud"],
     currentlyLearning: "Cloud",
-    education: "CSBS 3rd Year Student",
     motto: "Code with purpose, build with passion"
 };
 ```
@@ -38,7 +37,7 @@ let nitin = {
 ### 🛠️ Tech Toolbox
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,kotlin,react,nextjs,tailwind,html,css,nodejs,express,git,github,figma,aws,vite,graphql,docker,kubernetes,cpp,c,mysql" />
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,html,css,nodejs,express,git,github,figma,aws,vite,graphql,docker,kubernetes,cpp,c,mysql" />
 </div>
 
 <div align="center">
@@ -70,13 +69,4 @@ let nitin = {
 
 ---
 
-### 💡 Quote of the Day
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
 
----
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=nitinchakrawarti&icon=5&color=6" />
-</p>
